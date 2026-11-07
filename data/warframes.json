@@ -1,0 +1,722 @@
+[
+  {
+    "name": "Ash",
+    "kind": "Normal",
+    "description": "Behold the patron saint of the Orokin school of political assassination. Ash specializes in stealth. The edge of his blade is sooner felt than seen.",
+    "wiki": "https://wiki.warframe.com/w/Ash"
+  },
+  {
+    "name": "Ash Prime",
+    "kind": "Prime",
+    "description": "Distraction and subterfuge become lethal weapons with Ash Prime. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Ash%2FPrime"
+  },
+  {
+    "name": "Atlas",
+    "kind": "Normal",
+    "description": "Enemies tremble before the brawler with fists as hard as stone. Atlas deals high damage. Command terrestrial elements that form the foundation of any battlefield.",
+    "wiki": "https://wiki.warframe.com/w/Atlas"
+  },
+  {
+    "name": "Atlas Prime",
+    "kind": "Prime",
+    "description": "In bygone ages, mountains were said to house warriors. In this age, the mountain has become the warrior.",
+    "wiki": "https://wiki.warframe.com/w/Atlas%2FPrime"
+  },
+  {
+    "name": "Banshee",
+    "kind": "Normal",
+    "description": "Banshee's call heralds death. She maintains crowd control and identifies enemy weak points with sonic attacks. Few can hold their position when struck by her force.",
+    "wiki": "https://wiki.warframe.com/w/Banshee"
+  },
+  {
+    "name": "Banshee Prime",
+    "kind": "Prime",
+    "description": "Banshee Prime assails her foes by manipulating sonic forces to deadly effect. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Banshee%2FPrime"
+  },
+  {
+    "name": "Baruuk",
+    "kind": "Normal",
+    "description": "Beware the fury of the truly patient. Baruuk boasts survivability and crowd control. Pushed beyond his restraint, he unleashes the storm within.",
+    "wiki": "https://wiki.warframe.com/w/Baruuk"
+  },
+  {
+    "name": "Baruuk Prime",
+    "kind": "Prime",
+    "description": "Doomed are the fools who attack the peace and exhaust the restraint of this reluctant warrior.",
+    "wiki": "https://wiki.warframe.com/w/Baruuk%2FPrime"
+  },
+  {
+    "name": "Caliban",
+    "kind": "Normal",
+    "description": "The heir of twin kingdoms ascends. Biological and Sentient life meet in Caliban. An adept monarch, he offers crowd control and survivability. His creator had more than one world in mind.",
+    "wiki": "https://wiki.warframe.com/w/Caliban"
+  },
+  {
+    "name": "Caliban Prime",
+    "kind": "Prime",
+    "description": "Forged in celebration of the all-too-brief peace between the Orokin and Sentients, Caliban Prime is a true collaborative masterpiece. The heir of twin kingdoms arises in royal gold.",
+    "wiki": "https://wiki.warframe.com/w/Caliban%2FPrime"
+  },
+  {
+    "name": "Chroma",
+    "kind": "Normal",
+    "description": "Unleash the draconic. Chroma employs Heat, Electricity, Toxin, and Cold to deal high damage while maintaining survivability. Soar with winged fury.",
+    "wiki": "https://wiki.warframe.com/w/Chroma"
+  },
+  {
+    "name": "Chroma Prime",
+    "kind": "Prime",
+    "description": "Bind the elements and unleash untold destruction with Chroma Prime. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Chroma%2FPrime"
+  },
+  {
+    "name": "Citrine",
+    "kind": "Normal",
+    "description": "Gaze upon the Crystal Bastion. Citrine's crystalline might supports allies on the battlefield. Combat only enhances her fractal beauty.",
+    "wiki": "https://wiki.warframe.com/w/Citrine"
+  },
+  {
+    "name": "Citrine Prime",
+    "kind": "Prime",
+    "description": "The crystalline citadel ascends. Citrine Prime captivates with refined radiance, her brilliant gems set within the finest gold filigree.",
+    "wiki": "https://wiki.warframe.com/w/Citrine%2FPrime"
+  },
+  {
+    "name": "Cyte-09",
+    "kind": "Normal",
+    "description": "Move like a shadow, strike with force. The Orokin created a Warframe that marries damage and stealth to eliminate sensitive problems, but he disappeared in the chaos of their demise. All that remains is a batch name: Cyte-09.",
+    "wiki": "https://wiki.warframe.com/w/Cyte-09"
+  },
+  {
+    "name": "Dagath",
+    "kind": "Normal",
+    "description": "Never underestimate the power and wrath of sullen sadness. Dagath's malice deals high damage.",
+    "wiki": "https://wiki.warframe.com/w/Dagath"
+  },
+  {
+    "name": "Dante",
+    "kind": "Normal",
+    "description": "Seeker of knowledge. Keeper of history. Daring researcher of Leverian lore. Dante composes arcane tales to support allies and devastate enemies.",
+    "wiki": "https://wiki.warframe.com/w/Dante"
+  },
+  {
+    "name": "Ember",
+    "kind": "Normal",
+    "description": "Harness the power of fire. Ember’s heat deals high damage. She keeps a cool head when the battle is hot.",
+    "wiki": "https://wiki.warframe.com/w/Ember"
+  },
+  {
+    "name": "Ember Prime",
+    "kind": "Prime",
+    "description": "Ember Prime offers the same potential for wanton destruction as Ember but provides unique mod polarities, allowing for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Ember%2FPrime"
+  },
+  {
+    "name": "Equinox",
+    "kind": "Normal",
+    "description": "Equinox rises from the edge of day and night. Her Day form offers offensive support while her Night form offers defensive support. She thrives between realms.",
+    "wiki": "https://wiki.warframe.com/w/Equinox"
+  },
+  {
+    "name": "Equinox Prime",
+    "kind": "Prime",
+    "description": "Night and Day in final balance; the graceful perfection of the one that walks the borders.",
+    "wiki": "https://wiki.warframe.com/w/Equinox%2FPrime"
+  },
+  {
+    "name": "Excalibur",
+    "kind": "Normal",
+    "description": "Excalibur epitomizes the warrior spirit. His master swordsmanship deals high damage. He is the embodiment of martial excellence.",
+    "wiki": "https://wiki.warframe.com/w/Excalibur"
+  },
+  {
+    "name": "Excalibur Prime",
+    "kind": "Special",
+    "description": "Excalibur Prime is the epitome of mobility and offense, and features the same abilities as Excalibur, but has unique mod polarities installed allowing for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Excalibur%2FPrime"
+  },
+  {
+    "name": "Excalibur Umbra",
+    "kind": "Normal",
+    "description": "From the shadow of the long night emerges a new Excalibur.",
+    "wiki": "https://wiki.warframe.com/w/Excalibur_Umbra"
+  },
+  {
+    "name": "Follie",
+    "kind": "Normal",
+    "description": "Follie, the merry, macabre Shadowgrapher, brings ink to life. Support her squad and control enemy crowds with a myriad of versatile sketches and tricks.",
+    "wiki": "https://wiki.warframe.com/w/Follie"
+  },
+  {
+    "name": "Frost",
+    "kind": "Normal",
+    "description": "When Frost steps onto the battlefield, enemies experience a chill. Frost's attacks control crowds, protect objectives, and increase survivability. Wield the biting cold.",
+    "wiki": "https://wiki.warframe.com/w/Frost"
+  },
+  {
+    "name": "Frost Prime",
+    "kind": "Prime",
+    "description": "Frost Prime has the same chilling abilities as Frost but provides unique mod polarities, allowing for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Frost%2FPrime"
+  },
+  {
+    "name": "Gara",
+    "kind": "Normal",
+    "description": "Enemies are made fragile by Gara’s deadly touch. Gara’s vitric abilities provide her and her allies with survivability and deal high damage. Shatter the foe.",
+    "wiki": "https://wiki.warframe.com/w/Gara"
+  },
+  {
+    "name": "Gara Prime",
+    "kind": "Prime",
+    "description": "Continue the legend of the glass-armored warrior Gara. Dominate the battlefield with the power and purity of crystal.",
+    "wiki": "https://wiki.warframe.com/w/Gara%2FPrime"
+  },
+  {
+    "name": "Garuda",
+    "kind": "Normal",
+    "description": "Death’s crimson maiden sharpens her talons. Garuda weaponizes the blood of her foes to deal high damage. Sanguine beauty complements her deadly power.",
+    "wiki": "https://wiki.warframe.com/w/Garuda"
+  },
+  {
+    "name": "Garuda Prime",
+    "kind": "Prime",
+    "description": "White, gold and deepest scarlet, the queen of gore in full regalia.",
+    "wiki": "https://wiki.warframe.com/w/Garuda%2FPrime"
+  },
+  {
+    "name": "Gauss",
+    "kind": "Normal",
+    "description": "Take charge with the Saint of Altra. Gauss is fast, deals high damage, and has strong survivability. Movement charges his powerful battery, so never stop moving.",
+    "wiki": "https://wiki.warframe.com/w/Gauss"
+  },
+  {
+    "name": "Gauss Prime",
+    "kind": "Prime",
+    "description": "Quicksilver takes form. Gauss Prime brooks no talk of defeat.",
+    "wiki": "https://wiki.warframe.com/w/Gauss%2FPrime"
+  },
+  {
+    "name": "Grendel",
+    "kind": "Normal",
+    "description": "Grendel sees every battlefield as a smorgasbord. His insatiable appetite rewards him with high survivability. Enemies will be eaten. And regurgitated.",
+    "wiki": "https://wiki.warframe.com/w/Grendel"
+  },
+  {
+    "name": "Grendel Prime",
+    "kind": "Prime",
+    "description": "Primal. Insatiable. Grendel Prime devours all who oppose him.",
+    "wiki": "https://wiki.warframe.com/w/Grendel%2FPrime"
+  },
+  {
+    "name": "Gyre",
+    "kind": "Normal",
+    "description": "Annihilate enemies with the conductivity of coils and transmitters. Gyre’s electric attacks provide crowd control. She is the embodiment of elegant theory.",
+    "wiki": "https://wiki.warframe.com/w/Gyre"
+  },
+  {
+    "name": "Gyre Prime",
+    "kind": "Prime",
+    "description": "Gilded circuits spark and energize frenetic movements that echo through the ages. Dance into eternity with Gyre Prime.",
+    "wiki": "https://wiki.warframe.com/w/Gyre%2FPrime"
+  },
+  {
+    "name": "Harrow",
+    "kind": "Normal",
+    "description": "Achieve redemption through vengeance. The monastic Harrow increases damage to support allies. Defy enemies and ascend.",
+    "wiki": "https://wiki.warframe.com/w/Harrow"
+  },
+  {
+    "name": "Harrow Prime",
+    "kind": "Prime",
+    "description": "The Inquisitor Eternal arises, hallowed by the Void, preaching a gospel of iron and flame.",
+    "wiki": "https://wiki.warframe.com/w/Harrow%2FPrime"
+  },
+  {
+    "name": "Hildryn",
+    "kind": "Normal",
+    "description": "Strength is Hildryn's virtue. Her unique high-damage abilities are powered by her Shields, which can be recharged with Energy. Hildryn proves that a strong offense is a good defense.",
+    "wiki": "https://wiki.warframe.com/w/Hildryn"
+  },
+  {
+    "name": "Hildryn Prime",
+    "kind": "Prime",
+    "description": "Hildryn Prime proves that power is discipline’s reward.",
+    "wiki": "https://wiki.warframe.com/w/Hildryn%2FPrime"
+  },
+  {
+    "name": "Hydroid",
+    "kind": "Normal",
+    "description": "Hydroid summons the power of the ocean depths. He provides crowd control with aqueous attacks. His enemies will meet a watery demise.",
+    "wiki": "https://wiki.warframe.com/w/Hydroid"
+  },
+  {
+    "name": "Hydroid Prime",
+    "kind": "Prime",
+    "description": "Command the ocean's fury with this king of gold and silver. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Hydroid%2FPrime"
+  },
+  {
+    "name": "Inaros",
+    "kind": "Normal",
+    "description": "Inaros commands the fearsome desert. He survives like the ever-shifting sands that empower him. Legend recalls Inaros as the Fear-Eater.",
+    "wiki": "https://wiki.warframe.com/w/Inaros"
+  },
+  {
+    "name": "Inaros Prime",
+    "kind": "Prime",
+    "description": "Rise, eternal, to cast the fear of Inaros into them. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Inaros%2FPrime"
+  },
+  {
+    "name": "Ivara",
+    "kind": "Normal",
+    "description": "The huntress draws her bow. Ivara is stealth itself. Her enemies live in fear of her sudden attacks.",
+    "wiki": "https://wiki.warframe.com/w/Ivara"
+  },
+  {
+    "name": "Ivara Prime",
+    "kind": "Prime",
+    "description": "As regal and lethal as a nighttime wood, this is the queen of the hunt in her ultimate form.",
+    "wiki": "https://wiki.warframe.com/w/Ivara%2FPrime"
+  },
+  {
+    "name": "Jade",
+    "kind": "Normal",
+    "description": "Become enraptured by the song of devastation. Through her, the Jade Light can be a force of destruction or a source of support.",
+    "wiki": "https://wiki.warframe.com/w/Jade"
+  },
+  {
+    "name": "Khora",
+    "kind": "Normal",
+    "description": "Khora is red in whip and claw. She works together with her Kavat companion, Venari, to deal high damage and provide crowd control. Two bodies, one will.",
+    "wiki": "https://wiki.warframe.com/w/Khora"
+  },
+  {
+    "name": "Khora Prime",
+    "kind": "Prime",
+    "description": "A harmony of mistress and monster. The gilded huntress and her loyal Kavat, Venari, dominate the battlefield with their will.",
+    "wiki": "https://wiki.warframe.com/w/Khora%2FPrime"
+  },
+  {
+    "name": "Koumei",
+    "kind": "Normal",
+    "description": "Test your luck with the dice-maiden. Koumei weaves fate to unleash damage and ensure her survival. To the virtuous, she is an oracle. To the wicked, a perilous game of chance.",
+    "wiki": "https://wiki.warframe.com/w/Koumei"
+  },
+  {
+    "name": "Kullervo",
+    "kind": "Normal",
+    "description": "Kullervo answers for his sins and the sins of others. His daggers and melee prowess deal high damage. Seize the power of treachery to slake his thirst for revenge.",
+    "wiki": "https://wiki.warframe.com/w/Kullervo"
+  },
+  {
+    "name": "Lavos",
+    "kind": "Normal",
+    "description": "The serpents of Lavos encourage him as he transmutes the battlefield. He uses Toxin, Cold, Electricity, and Heat to deal elemental damage. Harness the power of the dark alchemist.",
+    "wiki": "https://wiki.warframe.com/w/Lavos"
+  },
+  {
+    "name": "Lavos Prime",
+    "kind": "Prime",
+    "description": "Some Warframes were Prime from the start. Others ascended. Lavos, the master of transmutation, bowed to no one as he forged his own path to valor.",
+    "wiki": "https://wiki.warframe.com/w/Lavos%2FPrime"
+  },
+  {
+    "name": "Limbo",
+    "kind": "Normal",
+    "description": "Master the rift between shadow and substance. Limbo disrupts time-space to provide crowd control. He is at home where others struggle with what is real.",
+    "wiki": "https://wiki.warframe.com/w/Limbo"
+  },
+  {
+    "name": "Limbo Prime",
+    "kind": "Prime",
+    "description": "Dance between realms with this golden rift walker. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Limbo%2FPrime"
+  },
+  {
+    "name": "Loki",
+    "kind": "Normal",
+    "description": "Loki knows the art of deception. The trickster employs stealth to sabotage enemies. Sow confusion.",
+    "wiki": "https://wiki.warframe.com/w/Loki"
+  },
+  {
+    "name": "Loki Prime",
+    "kind": "Prime",
+    "description": "Confuse, deceive and destroy with Loki Prime. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Loki%2FPrime"
+  },
+  {
+    "name": "Mag",
+    "kind": "Normal",
+    "description": "Take down your enemies with magnetic force. Mag alters magnetic fields to provide crowd control and strip enemy defenses. Few can resist her attraction or her repulsion.",
+    "wiki": "https://wiki.warframe.com/w/Mag"
+  },
+  {
+    "name": "Mag Prime",
+    "kind": "Prime",
+    "description": "The exquisite Mag Prime offers the same abilities as Mag but with unique mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Mag%2FPrime"
+  },
+  {
+    "name": "Mesa",
+    "kind": "Normal",
+    "description": "The gunslinger has a steady deadly hand. Each shot deals high damage. Mesa is the fastest draw in the realm.",
+    "wiki": "https://wiki.warframe.com/w/Mesa"
+  },
+  {
+    "name": "Mesa Prime",
+    "kind": "Prime",
+    "description": "Cast a long shadow with this lethal enforcer. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Mesa%2FPrime"
+  },
+  {
+    "name": "Mirage",
+    "kind": "Normal",
+    "description": "Mirage’s sleight of hand complements her might. Her dazzled foes take heavy damage. Doppelgangers, lasers, and traps are elements of her stagecraft.",
+    "wiki": "https://wiki.warframe.com/w/Mirage"
+  },
+  {
+    "name": "Mirage Prime",
+    "kind": "Prime",
+    "description": "Dazzle the opposition with this golden master of illusion and mayhem. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Mirage%2FPrime"
+  },
+  {
+    "name": "Narin",
+    "kind": "Normal",
+    "description": "Narin descends in swirling eddies, her blade keen and deadly as an icy wind. She wields ice to defend as deftly as her swift rapier strikes.",
+    "wiki": "https://wiki.warframe.com/w/Narin"
+  },
+  {
+    "name": "Nekros",
+    "kind": "Normal",
+    "description": "There is a reaper whose name is Nekros. He provides deathly crowd control. Erstwhile enemies become allies when Nekros calls up recruits from the dead.",
+    "wiki": "https://wiki.warframe.com/w/Nekros"
+  },
+  {
+    "name": "Nekros Prime",
+    "kind": "Prime",
+    "description": "Death's new master. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Nekros%2FPrime"
+  },
+  {
+    "name": "Nezha",
+    "kind": "Normal",
+    "description": "The mercurial firemonger protects the innocent. Nezha’s multifaceted tactics give him high survivability as he inflicts damage and provides crowd control. His fire is the clarion of hope.",
+    "wiki": "https://wiki.warframe.com/w/Nezha"
+  },
+  {
+    "name": "Nezha Prime",
+    "kind": "Prime",
+    "description": "Behold: the Scion of the Burning Wind, now before you in most courtly accoutrement. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Nezha%2FPrime"
+  },
+  {
+    "name": "Nidus",
+    "kind": "Normal",
+    "description": "Nidus draws strength from the Infestation. It bolsters him with survivability as he deals high damage and provides crowd control. Plague your enemies.",
+    "wiki": "https://wiki.warframe.com/w/Nidus"
+  },
+  {
+    "name": "Nidus Prime",
+    "kind": "Prime",
+    "description": "Mutation is endless. The ravening plague-bearer returns in a long-unseen form, seething with a primal strain of the Infestation.",
+    "wiki": "https://wiki.warframe.com/w/Nidus%2FPrime"
+  },
+  {
+    "name": "Nokko",
+    "kind": "Normal",
+    "description": "Spring into action with Nokko! With his strong roots and an array of tricky fungi this young defender will quickly grow on you",
+    "wiki": "https://wiki.warframe.com/w/Nokko"
+  },
+  {
+    "name": "Nova",
+    "kind": "Normal",
+    "description": "Harness antimatter. Nova uses antiparticles to provide crowd control and amplify damage output. She obliterates enemies by destabilizing matter itself.",
+    "wiki": "https://wiki.warframe.com/w/Nova"
+  },
+  {
+    "name": "Nova Prime",
+    "kind": "Prime",
+    "description": "Nova Prime wreaks devastation on her enemies using volatile antimatter. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Nova%2FPrime"
+  },
+  {
+    "name": "Nyx",
+    "kind": "Normal",
+    "description": "Psychic attacks make Nyx a dangerous foe. She reaches into enemy consciousness to provide crowd control and turn their attacks back on them. Such manipulation can turn the tide of battle.",
+    "wiki": "https://wiki.warframe.com/w/Nyx"
+  },
+  {
+    "name": "Nyx Prime",
+    "kind": "Prime",
+    "description": "Infiltrate the minds of your enemies with Nyx Prime. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Nyx%2FPrime"
+  },
+  {
+    "name": "Oberon",
+    "kind": "Normal",
+    "description": "Healing and suffering do Oberon’s bidding. His command of the natural world supports allies. Boon to his friends, bane of his foes.",
+    "wiki": "https://wiki.warframe.com/w/Oberon"
+  },
+  {
+    "name": "Oberon Prime",
+    "kind": "Prime",
+    "description": "Protect the balance with this regal forest guardian. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Oberon%2FPrime"
+  },
+  {
+    "name": "Octavia",
+    "kind": "Normal",
+    "description": "Octavia turns bass, beat, and melody into a symphony of devastation. The music of her Mandachord gives her high survivability and supports allies. Her composition means the enemy’s destruction.",
+    "wiki": "https://wiki.warframe.com/w/Octavia"
+  },
+  {
+    "name": "Octavia Prime",
+    "kind": "Prime",
+    "description": "Strike up a symphony of destruction with the mistress of music, Octavia, in her grandest and most spectacular form. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Octavia%2FPrime"
+  },
+  {
+    "name": "Oraxia",
+    "kind": "Normal",
+    "description": "Sinister grace interwoven with lethal versatility; the evolution of a perfect predator. Fear's name is Oraxia.",
+    "wiki": "https://wiki.warframe.com/w/Oraxia"
+  },
+  {
+    "name": "Orion & Sirius",
+    "kind": "Normal",
+    "description": "Wield the power of the stars in a constant battle for supremacy. The dueling sons, Sirius & Orion, occupy the space of a single Warframe, jockeying for position to rain cosmic destruction upon foes.",
+    "wiki": "https://wiki.warframe.com/w/Orion"
+  },
+  {
+    "name": "Protea",
+    "kind": "Normal",
+    "description": "Protea knows all about protection. Her vast arsenal inflicts damage and provides ally support. She can even manipulate time itself.",
+    "wiki": "https://wiki.warframe.com/w/Protea"
+  },
+  {
+    "name": "Protea Prime",
+    "kind": "Prime",
+    "description": "Behold the child of two fathers. Protea Prime once fulfilled Parvos Granum's vision of a time-wielding guardian. Now she upholds the Tenno ideal of defending the defenseless.",
+    "wiki": "https://wiki.warframe.com/w/Protea%2FPrime"
+  },
+  {
+    "name": "Qorvex",
+    "kind": "Normal",
+    "description": "Albrecht Entrati designed Qorvex to protect a Chosen Operator from the unique hazards of his lab. A Crucible Core gives Qorvex high survivability as he provides crowd control.",
+    "wiki": "https://wiki.warframe.com/w/Qorvex"
+  },
+  {
+    "name": "Revenant",
+    "kind": "Normal",
+    "description": "Macabre spectral power has risen. Infused with the essence of the Eidolon, Revenant has strong survivability and deals high damage. Enemies become his thralls.",
+    "wiki": "https://wiki.warframe.com/w/Revenant"
+  },
+  {
+    "name": "Revenant Prime",
+    "kind": "Prime",
+    "description": "The lost one rises. Reify the essence of the Eidolon as you wield Revenant Prime’s power.",
+    "wiki": "https://wiki.warframe.com/w/Revenant%2FPrime"
+  },
+  {
+    "name": "Rhino",
+    "kind": "Normal",
+    "description": "Rhino packs a punch. He boasts high survivability and crowd control. The wise would do well to stand clear when he charges.",
+    "wiki": "https://wiki.warframe.com/w/Rhino"
+  },
+  {
+    "name": "Rhino Prime",
+    "kind": "Prime",
+    "description": "Takes Rhino's ground-shaking abilities to the next level with altered mod polarities that offer greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Rhino%2FPrime"
+  },
+  {
+    "name": "Saryn",
+    "kind": "Normal",
+    "description": "Toxicity is Saryn’s strength. Her serpentine powers deal heavy damage. For Saryn, venom is a virtue.",
+    "wiki": "https://wiki.warframe.com/w/Saryn"
+  },
+  {
+    "name": "Saryn Prime",
+    "kind": "Prime",
+    "description": "A golden blossom conceals deadly nectar. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Saryn%2FPrime"
+  },
+  {
+    "name": "Sevagoth",
+    "kind": "Normal",
+    "description": "No longer adrift in the Void, Sevagoth has returned. He and his Shadow deal heavy damage and have high survivability. They are sustained by the reaping of wayward souls.",
+    "wiki": "https://wiki.warframe.com/w/Sevagoth"
+  },
+  {
+    "name": "Sevagoth Prime",
+    "kind": "Prime",
+    "description": "The gilded helmsman emerges from the tempest, his shadow a lure for doomed souls.",
+    "wiki": "https://wiki.warframe.com/w/Sevagoth%2FPrime"
+  },
+  {
+    "name": "Sirius & Orion",
+    "kind": "Normal",
+    "description": "Wield the power of the stars in a constant battle for supremacy. The dueling sons, Sirius & Orion, occupy the space of a single Warframe, jockeying for position to rain cosmic destruction upon foes.",
+    "wiki": "https://wiki.warframe.com/w/Sirius"
+  },
+  {
+    "name": "Styanax",
+    "kind": "Normal",
+    "description": "Styanax never wonders how many enemies he will face, only where he can find them. The hoplite deals high damage. Enemies tremble before his spear and shield.",
+    "wiki": "https://wiki.warframe.com/w/Styanax"
+  },
+  {
+    "name": "Styanax Prime",
+    "kind": "Prime",
+    "description": "Shield of the innocent. Spear of justice. Styanax Prime holds the line in defiance of tyranny.",
+    "wiki": "https://wiki.warframe.com/w/Styanax%2FPrime"
+  },
+  {
+    "name": "Temple",
+    "kind": "Normal",
+    "description": "Blazing with glamor and armed with an Infested guitar, Lizzie, Temple’s power chords light the flames of revolution.",
+    "wiki": "https://wiki.warframe.com/w/Temple"
+  },
+  {
+    "name": "Titania",
+    "kind": "Normal",
+    "description": "Titania’s fairy-like appearance belies her formidable regal power. The enchantress deals high damage and provides crowd control. She forces opponents to pay homage or perish.",
+    "wiki": "https://wiki.warframe.com/w/Titania"
+  },
+  {
+    "name": "Titania Prime",
+    "kind": "Prime",
+    "description": "Tempting and terrifying, this is Titania in her ultimate form.",
+    "wiki": "https://wiki.warframe.com/w/Titania%2FPrime"
+  },
+  {
+    "name": "Trinity",
+    "kind": "Normal",
+    "description": "Trinity embodies redemption and health. Her extraordinary healing powers support allies. Where others destroy, she restores.",
+    "wiki": "https://wiki.warframe.com/w/Trinity"
+  },
+  {
+    "name": "Trinity Prime",
+    "kind": "Prime",
+    "description": "Become the bastion that defends allies using powerful healing abilities with Trinity Prime. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Trinity%2FPrime"
+  },
+  {
+    "name": "Uriel",
+    "kind": "Normal",
+    "description": "To fight as the Heretic of Xata is to have demons at your back. Uriel incinerates foes with searing brimstone, and commands three fiendish summons to do his devil’s work.",
+    "wiki": "https://wiki.warframe.com/w/Uriel"
+  },
+  {
+    "name": "Valkyr",
+    "kind": "Normal",
+    "description": "Valkyr was modified into a highly motivated and fearsome killer. She is adept at dealing damage and surviving. Her battle cry strikes terror into all who hear it.",
+    "wiki": "https://wiki.warframe.com/w/Valkyr"
+  },
+  {
+    "name": "Valkyr Prime",
+    "kind": "Prime",
+    "description": "A proud fighter emerges unscarred by time or malice. Featuring altered mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Valkyr%2FPrime"
+  },
+  {
+    "name": "Vauban",
+    "kind": "Normal",
+    "description": "Vauban is the model of innovative technology. He deploys clever inventions to provide crowd control. His tenacity and focus make him formidable.",
+    "wiki": "https://wiki.warframe.com/w/Vauban"
+  },
+  {
+    "name": "Vauban Prime",
+    "kind": "Prime",
+    "description": "Transform the battlefield into a weapon with this gilded tactician. Features unique mod polarities for extended customization.",
+    "wiki": "https://wiki.warframe.com/w/Vauban%2FPrime"
+  },
+  {
+    "name": "Volt",
+    "kind": "Normal",
+    "description": "Electricity flows through Volt. His attacks deal high damage. Enemies will be shocked.",
+    "wiki": "https://wiki.warframe.com/w/Volt"
+  },
+  {
+    "name": "Volt Prime",
+    "kind": "Prime",
+    "description": "A glorious warrior from the past, Volt Prime features the same abilities as Volt but with unique mod polarities for greater customization.",
+    "wiki": "https://wiki.warframe.com/w/Volt%2FPrime"
+  },
+  {
+    "name": "Voruna",
+    "kind": "Normal",
+    "description": "Four beasts, one heart. Voruna's loyal wolf pack makes for a deadly combination of strength and stealth. Beware the monstrous howl that heralds fangs of vengeance.",
+    "wiki": "https://wiki.warframe.com/w/Voruna"
+  },
+  {
+    "name": "Voruna Prime",
+    "kind": "Prime",
+    "description": "Splendor and ferocity reach their savage apex in Voruna Prime. Though exalted by Orokin gold, she is more feral than ever.",
+    "wiki": "https://wiki.warframe.com/w/Voruna%2FPrime"
+  },
+  {
+    "name": "Wisp",
+    "kind": "Normal",
+    "description": "Wisp floats between the material and the ethereal. She accesses multiple dimensions to support her allies. Her countenance is mysterious and enigmatic.",
+    "wiki": "https://wiki.warframe.com/w/Wisp"
+  },
+  {
+    "name": "Wisp Prime",
+    "kind": "Prime",
+    "description": "Wisp Prime’s gilded splendor haunts the battlefield. Allies welcome her interdimensional beauty.",
+    "wiki": "https://wiki.warframe.com/w/Wisp%2FPrime"
+  },
+  {
+    "name": "Wukong",
+    "kind": "Normal",
+    "description": "The simian warrior is a mountain of strength. Wukong deals heavy damage and has high survivability. His quick trickster tactics are unforgettable.",
+    "wiki": "https://wiki.warframe.com/w/Wukong"
+  },
+  {
+    "name": "Wukong Prime",
+    "kind": "Prime",
+    "description": "The trickster-warrior ascends to his ultimate incarnation. ",
+    "wiki": "https://wiki.warframe.com/w/Wukong%2FPrime"
+  },
+  {
+    "name": "Xaku",
+    "kind": "Normal",
+    "description": "Broken Warframes adrift in the Void converged to create Xaku. Together, they deal high damage. Xaku proves that the sum of the whole is greater than its parts.",
+    "wiki": "https://wiki.warframe.com/w/Xaku"
+  },
+  {
+    "name": "Xaku Prime",
+    "kind": "Prime",
+    "description": "The child of war and void is reborn in gold. That which was once shattered may rise stronger than that which was never broken.",
+    "wiki": "https://wiki.warframe.com/w/Xaku%2FPrime"
+  },
+  {
+    "name": "Yareli",
+    "kind": "Normal",
+    "description": "The waverider can unleash a flood of destruction on the battlefield. Yareli’s aqueous attacks deal high damage. Surf’s up. Enemies down.",
+    "wiki": "https://wiki.warframe.com/w/Yareli"
+  },
+  {
+    "name": "Yareli Prime",
+    "kind": "Prime",
+    "description": "The Waverider arises, reborn from the ocean foam. In her original Orokin-era splendor she embodies the undying vigor of youth.",
+    "wiki": "https://wiki.warframe.com/w/Yareli%2FPrime"
+  },
+  {
+    "name": "Zephyr",
+    "kind": "Normal",
+    "description": "Command the power of the wind. Zephyr’s cyclonic abilities protect her, deal high damage, and provide crowd control. She swoops in from above and leaves a path of destruction.",
+    "wiki": "https://wiki.warframe.com/w/Zephyr"
+  },
+  {
+    "name": "Zephyr Prime",
+    "kind": "Prime",
+    "description": "Take to the skies with this golden bird of destruction.",
+    "wiki": "https://wiki.warframe.com/w/Zephyr%2FPrime"
+  }
+]

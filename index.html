@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A private, browser-based Warframe collection tracker."><title>Warframe Collection Tracker</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><h1>WARFRAME // Collection Tracker</h1><p>Track every Warframe variant. Built frames sort below missing frames; Maxed frames stay at the bottom.</p></header>
+<main>
+ <section class="stats" aria-label="Collection summary"><div class="stat"><strong id="total">0</strong><span>Total tracked</span></div><div class="stat"><strong id="missing">0</strong><span>Not built</span></div><div class="stat"><strong id="built">0</strong><span>Built, not maxed</span></div><div class="stat"><strong id="maxed">0</strong><span>Maxed</span></div></section>
+ <div class="bar" aria-label="Maxed progress"><div id="progress"></div></div>
+ <div class="toolbar"><input id="search" type="search" placeholder="Search Warframe…" aria-label="Search Warframe"><select id="kind" aria-label="Frame type"><option value="All">All variants</option><option value="Normal">Normal + Umbra</option><option value="Prime">Prime only</option><option value="Special">Exclusive special</option></select><select id="status" aria-label="Status filter"><option value="All">All statuses</option><option value="Not built">Not built</option><option value="Built">Built</option><option value="Maxed">Maxed</option></select></div>
+ <div class="tools"><button id="bookmark" type="button">Copy bookmark link</button><button id="export" type="button">Export backup (.json)</button><button id="import" type="button">Import backup</button><input id="file" type="file" accept="application/json,.json" hidden><button id="reset" type="button">Reset progress</button></div>
+ <p class="note">Progress is mirrored to local storage and a first-party cookie on this device. A bookmark link embeds an encoded checklist in the URL; anyone with that URL can read it. JSON backups remain the best option for long-term storage.</p>
+ <div id="message" role="status" aria-live="polite"></div><div id="list"><p class="empty">Loading current Warframe data…</p></div>
+ <footer>Catalog data is refreshed weekly from <a href="https://github.com/WFCD/warframe-items" target="_blank" rel="noopener noreferrer">WFCD/warframe-items</a>, which derives its catalog from Warframe game data. Acquisition details link to the official community Wiki. This independent fan project does not connect to your game account.<br><a href="https://wiki.warframe.com/w/Warframes" target="_blank" rel="noopener noreferrer">Warframe Wiki — all frames</a> · <a href="https://www.warframe.com/droptables" target="_blank" rel="noopener noreferrer">Official drop tables</a></footer>
+</main><script src="app.js" defer></script></body></html>
