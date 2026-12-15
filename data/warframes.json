@@ -48,6 +48,12 @@
     "wiki": "https://wiki.warframe.com/w/Baruuk%2FPrime"
   },
   {
+    "name": "Brysko",
+    "kind": "Normal",
+    "description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
+    "wiki": "https://wiki.warframe.com/w/Brysko"
+  },
+  {
     "name": "Caliban",
     "kind": "Normal",
     "description": "The heir of twin kingdoms ascends. Biological and Sentient life meet in Caliban. An adept monarch, he offers crowd control and survivability. His creator had more than one world in mind.",
@@ -310,6 +316,12 @@
     "kind": "Normal",
     "description": "Kullervo answers for his sins and the sins of others. His daggers and melee prowess deal high damage. Seize the power of treachery to slake his thirst for revenge.",
     "wiki": "https://wiki.warframe.com/w/Kullervo"
+  },
+  {
+    "name": "Kullervo Prime",
+    "kind": "Prime",
+    "description": "The golden promise of Kullervo's origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
+    "wiki": "https://wiki.warframe.com/w/Kullervo%2FPrime"
   },
   {
     "name": "Lavos",
